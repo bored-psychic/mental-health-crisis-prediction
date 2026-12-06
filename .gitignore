@@ -26,3 +26,14 @@ outputs/shap_importance.csv
 
 # Claude Code local tooling/skills (not part of the project)
 .claude/
+
+# AI agent / editor files — keep local, never push
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.windsurf/
+.aider*
+.github/copilot-instructions.md
